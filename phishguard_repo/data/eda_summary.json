@@ -1,0 +1,22 @@
+{
+  "raw_emails": 1012,
+  "duplicates_removed": 13,
+  "missing_subjects_imputed": 8,
+  "clean_emails": 999,
+  "legitimate_count": 600,
+  "phishing_count": 399,
+  "phishing_rate": 0.3994,
+  "engineered_url_text_features": [
+    "url_count",
+    "has_ip_url",
+    "has_at_symbol",
+    "url_length_max",
+    "subdomain_depth_max",
+    "suspicious_tld_flag",
+    "non_https_flag",
+    "urgency_keyword_count",
+    "credential_keyword_count",
+    "uppercase_ratio",
+    "exclamation_count"
+  ]
+}

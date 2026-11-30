@@ -1,0 +1,96 @@
+{
+  "cv_models_threshold_0.50": {
+    "Keyword Rule Baseline": {
+      "accuracy": 0.6296,
+      "precision": 0.5268,
+      "recall": 0.7143,
+      "f1": 0.6064,
+      "roc_auc": 0.6438,
+      "tp": 285,
+      "fp": 256,
+      "fn": 114,
+      "tn": 344
+    },
+    "Gaussian Naive Bayes": {
+      "accuracy": 0.972,
+      "precision": 0.9344,
+      "recall": 1.0,
+      "f1": 0.9661,
+      "roc_auc": 0.9883,
+      "tp": 399,
+      "fp": 28,
+      "fn": 0,
+      "tn": 572
+    },
+    "L2 Logistic Regression": {
+      "accuracy": 0.8849,
+      "precision": 1.0,
+      "recall": 0.7118,
+      "f1": 0.8316,
+      "roc_auc": 0.941,
+      "tp": 284,
+      "fp": 0,
+      "fn": 115,
+      "tn": 600
+    }
+  },
+  "selected_model": "L2 Logistic Regression",
+  "triage_threshold_0.35": {
+    "accuracy": 0.8849,
+    "precision": 1.0,
+    "recall": 0.7118,
+    "f1": 0.8316,
+    "roc_auc": 0.941,
+    "tp": 284,
+    "fp": 0,
+    "fn": 115,
+    "tn": 600
+  },
+  "top_predictive_features": [
+    {
+      "feature": "url_length_max",
+      "weight": 2.1999
+    },
+    {
+      "feature": "subdomain_depth_max",
+      "weight": -2.1398
+    },
+    {
+      "feature": "suspicious_tld_flag",
+      "weight": 1.9606
+    },
+    {
+      "feature": "has_ip_url",
+      "weight": 1.3955
+    },
+    {
+      "feature": "non_https_flag",
+      "weight": 0.9582
+    },
+    {
+      "feature": "tfidf:sign",
+      "weight": 0.5789
+    },
+    {
+      "feature": "tfidf:is",
+      "weight": -0.3961
+    },
+    {
+      "feature": "tfidf:from",
+      "weight": 0.378
+    },
+    {
+      "feature": "tfidf:to",
+      "weight": 0.3704
+    },
+    {
+      "feature": "tfidf:in",
+      "weight": 0.3578
+    }
+  ],
+  "evaluation": {
+    "method": "5-fold stratified group cross-validation",
+    "grouping": "generated email template family",
+    "dataset": "synthetic; external validation is still required"
+  }
+}
